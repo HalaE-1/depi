@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+#homepage
+{
+    background: linear-gradient(to right, #0d6efd, #0a58ca);
+}
